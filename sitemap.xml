@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vorschau: robots.txt sperrt alles, alle Seiten noindex. Sitemap erst im Echtbetrieb einreichen. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.naturbursche-gartenbau.de/</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/leistungen.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/projekte.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/gartenplanung.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/ablauf.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/ueber-naturbursche.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/faq.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/kontakt.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/anfrage.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/impressum.html</loc></url>
+  <url><loc>https://www.naturbursche-gartenbau.de/datenschutz.html</loc></url>
+</urlset>
